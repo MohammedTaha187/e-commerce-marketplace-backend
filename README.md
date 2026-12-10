@@ -135,8 +135,8 @@ A ready-to-use **Postman Collection** is included in the project root.
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/MohammedTaha187/e-commerce-marketplace-Bacend.git
-    cd e-commerce-marketplace
+    git clone https://github.com/MohammedTaha187/e-commerce-marketplace-backend.git
+    cd e-commerce-marketplace-backend
     ```
 
 2.  **Install Dependencies**
